@@ -5,6 +5,20 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [1.9.9] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v1.9.8, each with green checks:
+
+- chore(deps): bump the npm group across 1 directory with 10 updates (#122)
+- ci(dependabot): monatlich und gruppiert (#129)
+- chore(ci): bump the actions group across 1 directory with 6 updates (#132)
+- chore(deps): bump the cargo group with 5 updates (#130)
+- chore(deps): bump mailparse from 0.18.0 to 0.19.0 (#131)
+
+---
+
 ## [1.9.8] - 2026-12-05
 
 ### Fixed
